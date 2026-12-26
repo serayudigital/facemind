@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Eleven items for a Facebook Page audit. Score each honestly; a generous score helps nobody. The weighting is deliberate: the visual grid and first-line clarity are worth more than decoration, because they are what a stranger arriving from one post processes before deciding to follow.",
+  "items": [
+    {
+      "id": "Page_name",
+      "points": 10,
+      "full_marks": "The Page name and handle say who or what this is, in words a reader can repeat.",
+      "common_fail": "A name that needs explaining, or handle and name that disagree."
+    },
+    {
+      "id": "banner_promise",
+      "points": 10,
+      "full_marks": "The banner states who the Page is for, what it makes, and the publish rhythm if there is one.",
+      "common_fail": "Decoration with no promise, or text cropped on mobile."
+    },
+    {
+      "id": "about_text",
+      "points": 8,
+      "full_marks": "The about section names the audience, the pillars, and one proof, as sentences.",
+      "common_fail": "Keyword soup, or blank."
+    },
+    {
+      "id": "trailer_or_featured",
+      "points": 10,
+      "full_marks": "A pinned post or featured video answers 'what is this Page' for a stranger in under a minute.",
+      "common_fail": "Nothing featured, or the oldest post by default."
+    },
+    {
+      "id": "visual_grid",
+      "points": 12,
+      "full_marks": "Recent visuals read as one Page at small size: one focal point, three words or fewer, consistent style.",
+      "common_fail": "Twelve visuals that look like twelve Pages."
+    },
+    {
+      "id": "title_clarity",
+      "points": 12,
+      "full_marks": "Recent titles make specific promises a stranger understands without context.",
+      "common_fail": "Topic labels instead of promises: 'Update', 'My thoughts', 'Part 4'."
+    },
+    {
+      "id": "seriess_series",
+      "points": 10,
+      "full_marks": "Seriess group posts into a binge path with an order and a promise.",
+      "common_fail": "Loose posts with part numbers and no grouping."
+    },
+    {
+      "id": "opening_lines",
+      "points": 10,
+      "full_marks": "Recent posts confirm the first-line promise in the opening lines, no greeting or announcement.",
+      "common_fail": "Page intro, greeting, or background before the topic."
+    },
+    {
+      "id": "community_presence",
+      "points": 8,
+      "full_marks": "Comments are answered, a useful comment is pinned, and questions become posts.",
+      "common_fail": "Comments unanswered, or only heart emojis."
+    },
+    {
+      "id": "path_to_offer",
+      "points": 6,
+      "full_marks": "One clear path from Page to offer: caption link, store, membership, or none yet and honest about it.",
+      "common_fail": "Three competing paths, or a dead link."
+    },
+    {
+      "id": "consistency",
+      "points": 4,
+      "full_marks": "Recent posts serve the stated pillars in the stated voice.",
+      "common_fail": "Topic and voice change every publish."
+    }
+  ]
+}

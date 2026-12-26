@@ -1,0 +1,49 @@
+{
+  "$comment": "Where the searchable words go on Facebook. Search here means a reader typing words into Facebook, not a web search engine. No weights are claimed; nobody outside the platform knows them.",
+  "version": "1.0.0",
+  "principle": "Write the words the reader would type, in the places a reader reads: the title, the first caption lines, the section titles, and the spoken script. Hashtags label the post; they do not carry the search terms alone.",
+  "placements": [
+    {
+      "place": "title",
+      "rule": "The search phrase appears as plain language, early enough to survive truncation.",
+      "why": "It is read first, by readers and by search."
+    },
+    {
+      "place": "caption_first_lines",
+      "rule": "The first lines restate the promise with the search words, then links and credits.",
+      "why": "It is the part shown before 'more', and indexed as text."
+    },
+    {
+      "place": "sections",
+      "rule": "Chapter titles use the reader's words for each sub-question.",
+      "why": "Sections are a table of contents a searcher can scan."
+    },
+    {
+      "place": "spoken_script",
+      "rule": "Say the topic words out loud, naturally, in the opening.",
+      "why": "Captions and transcripts start from the audio."
+    },
+    {
+      "place": "hashtags",
+      "rule": "A few specific labels: topic, audience, series name. No wall of generic tags.",
+      "why": "Labels describe; stuffing describes nothing and caps the search score."
+    },
+    {
+      "place": "series_and_Page",
+      "rule": "Series titles and the Page about text use the same vocabulary as the posts.",
+      "why": "A reader arriving from search checks whether the Page is about their problem."
+    }
+  ],
+  "keyword_rules": [
+    "Take keywords from audience.md: the reader's words, not industry words.",
+    "One primary phrase per post, matching the one idea of the post.",
+    "If the phrase cannot be said out loud naturally, it is the wrong phrase.",
+    "Never list keywords the post does not answer. That is bait in text form."
+  ],
+  "checks": [
+    "Primary phrase present in title and caption text, not only in hashtags.",
+    "Phrase appears early in the title and caption.",
+    "Caption still reads as sentences a person would write.",
+    "Chapter timestamps start at 0:00 and increase."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "facemind",
+  "description": "Facebook intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for hooks, posts and retention, caption linting, community and group playbooks, and a quality control pipeline that runs before anything is published.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "homepage": "https://github.com/serayudigital/facemind",
+  "repository": "https://github.com/serayudigital/facemind",
+  "license": "MIT",
+  "keywords": [
+    "facebook",
+    "page",
+    "reels",
+    "groups",
+    "community",
+    "content",
+    "scoring",
+    "brand",
+    "marketing"
+  ]
+}
